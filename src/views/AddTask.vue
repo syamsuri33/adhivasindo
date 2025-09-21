@@ -124,6 +124,7 @@ async function saveTask() {
     position: 'bottom',
     color: 'success',
   })
+  
   await toast.present()
 
   modalController.dismiss()
